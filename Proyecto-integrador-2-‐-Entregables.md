@@ -19,3 +19,69 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
 | [Nombre Miembro 5] | correo5@eafit.edu.co | [Foto] | Product Owner | Requisitos, priorización, comunicación con stakeholders |
  
 ---
+
+## 1.3 Público Objetivo y Contexto
+ 
+### Público Objetivo
+ 
+#### 1. Estudiantes de Ingeniería Electrónica
+- **Perfil**: Estudiantes de pregrado en cursos de electrónica analógica y digital
+- **Nivel de experiencia**: Novatos a intermedios
+- **Dolor**: Dificultad para interpretar esquemáticos y entender la correspondencia entre plano teórico y montaje físico
+- **Beneficio**: Aprendizaje guiado, visual y paso a paso
+#### 2. Profesores de Electrónica
+- **Perfil**: Docentes de cátedras de circuitos, electrónica y laboratorios
+- **Nivel de experiencia**: Avanzado
+- **Dolor**: Tiempo dedicado a explicar montajes repetitivamente; dificultad para estandarizar instrucciones
+- **Beneficio**: Herramienta didáctica escalable, consistente y con evidencia de aprendizaje
+#### 3. Profesionales y Técnicos
+- **Perfil**: Ingenieros, técnicos de campo, makers y hobbyistas
+- **Nivel de experiencia**: Intermedio a avanzado
+- **Dolor**: Falta de documentación visual para prototipos rápidos
+- **Beneficio**: Generación automática de documentación de montaje
+### Contexto del Sistema
+ 
+#### Sistemas que Interactúan
+ 
+```
+┌─────────────────────────────────────────────────────────────┐
+│                   USUARIOS FINALES                           │
+│  (Estudiantes, Profesores, Técnicos)                         │
+└──────────────────────┬──────────────────────────────────────┘
+                       │
+        ┌──────────────┴──────────────┐
+        ▼                             ▼
+┌──────────────────┐        ┌──────────────────┐
+│  APLICACIÓN WEB  │        │  NAVEGADOR WEB   │
+│    Frontend      │◄──────►│  (Chrome, Safari,│
+│   (React + Vite)│        │   Firefox, Edge) │
+└────────┬─────────┘        └──────────────────┘
+         │
+         │ (HTTP/WebSocket)
+         ▼
+┌──────────────────────────────────────────┐
+│          BACKEND (FastAPI)               │
+│  ┌──────────────┐   ┌──────────────────┐ │
+│  │ Extractor    │   │ Planner Agent    │ │
+│  │ Agent        │   │ (LangGraph)      │ │
+│  └──────┬───────┘   └────────┬─────────┘ │
+└─────────┼────────────────────┼───────────┘
+          │                    │
+    ┌─────▼─────┐        ┌─────▼──────┐
+    │ Gemini 2.0│        │ Librería   │
+    │ Flash API │        │ de Comp.   │
+    └───────────┘        └────────────┘
+```
+ 
+#### Hardware y Software Relacionados
+ 
+| Sistema | Tipo | Descripción | Interacción |
+|---|---|---|---|
+| **Cámara/Teléfono** | Hardware | Dispositivo para capturar imagen del esquemático | Captura de entrada |
+| **Protoboard física** | Hardware | Tablero de prototipado de circuitos | Referencia visual |
+| **Gemini 2.0 Flash** | Software (IA) | Modelo multimodal para análisis de imágenes | Análisis de esquemáticos |
+| **LangGraph** | Software | Framework de orquestación de agentes | Coordinación de agentes |
+| **Konva.js** | Software | Librería de canvas para visualización interactiva | Render dinámico |
+| **Base de datos** | Software | Almacenamiento de componentes, esquemáticos y sesiones | Persistencia |
+ 
+---
