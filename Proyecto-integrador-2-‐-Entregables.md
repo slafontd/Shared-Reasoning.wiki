@@ -85,3 +85,48 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
 | **Base de datos** | Software | Almacenamiento de componentes, esquemáticos y sesiones | Persistencia |
  
 ---
+
+### Interacción por Tipo de Usuario
+ 
+#### A. Flujo del Estudiante
+ 
+1. **Acceso**: Inicia sesión en la plataforma web
+2. **Carga**: Sube una foto de un esquemático (asignado por profesor o autoexploración)
+3. **Análisis**: Espera a que el sistema analice la imagen (2-5 segundos)
+4. **Visualización**: Ve instrucciones paso a paso en la pantalla
+5. **Seguimiento**: Arma el circuito siguiendo los pasos animados
+6. **Validación**: Puede marcar como "completado" y ver retroalimentación
+7. **Historial**: Guarda esquemáticos para revisar posteriormente
+#### B. Flujo del Profesor
+ 
+1. **Preparación**: Carga esquemáticos que desea usar en clase
+2. **Configuración**: Define parámetros de la sesión (tiempo, dificultad, etc.)
+3. **Asignación**: Comparte enlace de esquemáticos con estudiantes
+4. **Monitoreo**: Ve en tiempo real el progreso de cada estudiante
+5. **Intervención**: Puede enviar hints o correcciones si nota dificultades
+6. **Evaluación**: Accede a reportes de desempeño y errores comunes
+7. **Iteración**: Usa datos para mejorar futuras sesiones
+#### C. Flujo del Técnico/Hobbyista
+ 
+1. **Búsqueda**: Carga esquemático de un proyecto que quiere replicar
+2. **Análisis**: Obtiene instrucciones automáticas para el montaje
+3. **Documentación**: Descarga guía PDF con instrucciones para compartir
+4. **Construcción**: Arma el circuito de manera independiente
+5. **Referencia**: Usa la plataforma como documentación rápida
+
+### Términos del Sistema
+ 
+| Término | Definición | Relación con el Proyecto |
+|---|---|---|
+| **Extractor Agent** | Agente de IA especializado en analizar imágenes de esquemáticos y extraer información estructurada | Primera fase del pipeline: convierte imagen → netlist JSON |
+| **Planner Agent** | Agente de IA que convierte la topología del circuito en instrucciones paso a paso y coordenadas físicas | Segunda fase del pipeline: convierte netlist → instrucciones ejecutables |
+| **LangGraph** | Framework de orquestación que coordina múltiples agentes de IA en una secuencia | Tecnología base para coordinar los dos agentes |
+| **Gemini 2.0 Flash** | Modelo multimodal de Google especializado en visión y análisis de imágenes | Motor de análisis de esquemáticos del Extractor Agent |
+| **FastAPI** | Framework de desarrollo web moderno para APIs REST en Python | Backend del sistema |
+| **React** | Librería JavaScript para construcción de interfaces de usuario interactivas | Frontend de la plataforma web |
+| **Konva.js** | Librería para renderizado de gráficos 2D interactivos en canvas HTML | Tecnología del canvas interactivo |
+| **Hints / Sugerencias** | Ayudas contextuales que el profesor o sistema pueden enviar durante el montaje | Mejora la experiencia de aprendizaje |
+| **API REST** | Interfaz para comunicación entre frontend y backend usando protocolos HTTP estándares | Arquitectura de comunicación cliente-servidor |
+| **WebSocket** | Protocolo de comunicación bidireccional en tiempo real | Para colaboración en vivo y monitoreo del profesor |
+| **Base de Datos** | Sistema de almacenamiento persistente para usuarios, esquemáticos y sesiones | Infraestructura de datos |
+| **MVP (Minimum Viable Product)** | Versión mínima del producto con funcionalidades esenciales | Alcance del Sprint 0, Unificación y análisis básico |
