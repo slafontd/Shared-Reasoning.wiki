@@ -12,11 +12,11 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
  
 | Nombre Completo | Correo Institucional | Foto | Rol | Responsabilidades |
 |---|---|---|---|---|
-| [Nombre Miembro 1] | correo1@eafit.edu.co | [Foto] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
-| [Nombre Miembro 2] | correo2@eafit.edu.co | [Foto] | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
+| Santiago Lafont Diaz| correo1@eafit.edu.co | [Foto] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
+| Yilmar David Murillo Jordan | correo2@eafit.edu.co | [Foto] | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
 | Samuel Orozco Valencia | sorozcov@eafit.edu.co | [Foto] | Desarrollador Frontend | UI/UX, React, canvas interactivo, render 3D |
-| [Nombre Miembro 4] | correo4@eafit.edu.co | [Foto] | QA / Validación | Pruebas de funcionalidad, casos de prueba, validación con usuarios |
-| [Nombre Miembro 5] | correo5@eafit.edu.co | [Foto] | Product Owner | Requisitos, priorización, comunicación con stakeholders |
+| Mariana Patiño Arboleda | correo4@eafit.edu.co | [Foto] | QA / Validación | Pruebas de funcionalidad, casos de prueba, validación con usuarios |
+
  
 ---
 
@@ -25,20 +25,11 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
 ### Público Objetivo
  
 #### 1. Estudiantes de Ingeniería Electrónica
-- **Perfil**: Estudiantes de pregrado en cursos de electrónica analógica y digital
-- **Nivel de experiencia**: Novatos a intermedios
-- **Dolor**: Dificultad para interpretar esquemáticos y entender la correspondencia entre plano teórico y montaje físico
-- **Beneficio**: Aprendizaje guiado, visual y paso a paso
+Estudiantes de pregrado en cursos de electrónica analógica y digital, con un nivel bajo a intermedio, que tengan dificultad para interpretar esquemáticos y entender la correspondencia entre plano teórico y montaje físico tendrán la ventaja de un aprendizaje guiado, visual y paso a paso
 #### 2. Profesores de Electrónica
-- **Perfil**: Docentes de cátedras de circuitos, electrónica y laboratorios
-- **Nivel de experiencia**: Avanzado
-- **Dolor**: Tiempo dedicado a explicar montajes repetitivamente; dificultad para estandarizar instrucciones
-- **Beneficio**: Herramienta didáctica escalable, consistente y con evidencia de aprendizaje
+Docentes de circuitos, electrónica y laboratorios con este software mermará tiempo dedicado a explicar montajes repetitivamente; dificultad para estandarizar instrucciones, a demás tendrán una herramienta didáctica escalable, consistente y con evidencia de aprendizaje
 #### 3. Profesionales y Técnicos
-- **Perfil**: Ingenieros, técnicos de campo, makers y hobbyistas
-- **Nivel de experiencia**: Intermedio a avanzado
-- **Dolor**: Falta de documentación visual para prototipos rápidos
-- **Beneficio**: Generación automática de documentación de montaje
+Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel intermedio a avanzado que tengan el problema de falta de documentación visual para prototipos rápidos con el programa tendrán la oportunidad de generación automática de documentación de montaje
 ### Contexto del Sistema
  
 #### Sistemas que Interactúan
@@ -130,3 +121,27 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
 | **WebSocket** | Protocolo de comunicación bidireccional en tiempo real | Para colaboración en vivo y monitoreo del profesor |
 | **Base de Datos** | Sistema de almacenamiento persistente para usuarios, esquemáticos y sesiones | Infraestructura de datos |
 | **MVP (Minimum Viable Product)** | Versión mínima del producto con funcionalidades esenciales | Alcance del Sprint 0, Unificación y análisis básico |
+
+# Sección 2 - Determinación de necesidades
+## Requisitos funcionales
+
+
+
+## Análisis de la competencia
+- Tinkercad circuits: esta aplicación ofrece circuitos virtuales, Arduino, simulaciones, tutoriales. El precio de está es gratis. La principal diferencia con nosotros es que no parte necesariamente de un esquemático para generar autamáticamente un montaje físico guiado.
+-CircuitLab: es un editor de simulación de circuitos. El precio de la app está desde US$24/año Micro licencias académicas disponibles. Se diferencia de nosotros en que ellos tienen un enfoque más fuerte en esquemas/simulación no en guía educativa de montaje físico generada por IA.
+-Multisin Live: Ofrece esquemáticos y simulación SPICE online. El precio es gratis. Se diferencia a nosotros por que esta orientado principalmente a simulación, no a transformar automáticamente un esquema en una guía de protoboard mediante interacción Humano-IA.
+
+#Sección 3 - User story mapping y Backlog del producto
+
+## Story mapping
+
+
+## Backlog
+Link del backlog: https://github.com/users/slafontd/projects/8/views/1?layout=board
+
+## Sprint 1 planning
+
+
+
+
