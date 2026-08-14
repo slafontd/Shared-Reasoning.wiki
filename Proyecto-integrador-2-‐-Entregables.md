@@ -77,18 +77,18 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
  
 ---
 
-### Interacción por Tipo de Usuario
+## 1.4 Descripción del proceso de interacción
  
-#### A. Flujo del Estudiante
+- Flujo del Estudiante
  
 1. **Acceso**: Inicia sesión en la plataforma web
 2. **Carga**: Sube una foto de un esquemático (asignado por profesor o autoexploración)
-3. **Análisis**: Espera a que el sistema analice la imagen (2-5 segundos)
+3. **Análisis**: Espera a que el sistema analice la imagen (5-15 segundos)
 4. **Visualización**: Ve instrucciones paso a paso en la pantalla
 5. **Seguimiento**: Arma el circuito siguiendo los pasos animados
 6. **Validación**: Puede marcar como "completado" y ver retroalimentación
 7. **Historial**: Guarda esquemáticos para revisar posteriormente
-#### B. Flujo del Profesor
+- Flujo del Profesor
  
 1. **Preparación**: Carga esquemáticos que desea usar en clase
 2. **Configuración**: Define parámetros de la sesión (tiempo, dificultad, etc.)
@@ -97,7 +97,7 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 5. **Intervención**: Puede enviar hints o correcciones si nota dificultades
 6. **Evaluación**: Accede a reportes de desempeño y errores comunes
 7. **Iteración**: Usa datos para mejorar futuras sesiones
-#### C. Flujo del Técnico/Hobbyista
+- Flujo del Técnico/Hobbyista
  
 1. **Búsqueda**: Carga esquemático de un proyecto que quiere replicar
 2. **Análisis**: Obtiene instrucciones automáticas para el montaje
@@ -105,7 +105,7 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 4. **Construcción**: Arma el circuito de manera independiente
 5. **Referencia**: Usa la plataforma como documentación rápida
 
-### Términos del Sistema
+### Glosario de términos
  
 | Término | Definición | Relación con el Proyecto |
 |---|---|---|
@@ -123,24 +123,25 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 | **MVP (Minimum Viable Product)** | Versión mínima del producto con funcionalidades esenciales | Alcance del Sprint 0, Unificación y análisis básico |
 
 # Sección 2 - Determinación de necesidades
-## Requisitos funcionales
+## 2.1 Requisitos funcionales
 
 
 
-## Análisis de la competencia
+## 2.2 Análisis de la competencia
 - Tinkercad circuits: esta aplicación ofrece circuitos virtuales, Arduino, simulaciones, tutoriales. El precio de está es gratis. La principal diferencia con nosotros es que no parte necesariamente de un esquemático para generar autamáticamente un montaje físico guiado.
 -CircuitLab: es un editor de simulación de circuitos. El precio de la app está desde US$24/año Micro licencias académicas disponibles. Se diferencia de nosotros en que ellos tienen un enfoque más fuerte en esquemas/simulación no en guía educativa de montaje físico generada por IA.
 -Multisin Live: Ofrece esquemáticos y simulación SPICE online. El precio es gratis. Se diferencia a nosotros por que esta orientado principalmente a simulación, no a transformar automáticamente un esquema en una guía de protoboard mediante interacción Humano-IA.
 
 #Sección 3 - User story mapping y Backlog del producto
 
-## Story mapping
+## 3.1 Story mapping
 
 
-## Backlog
+## 3.2 Backlog
 Link del backlog: https://github.com/users/slafontd/projects/8/views/1?layout=board
 
-## Sprint 1 planning
+## 3.3 Sprint 1 planning
+
 
 
 
