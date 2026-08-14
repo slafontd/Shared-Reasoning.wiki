@@ -16,7 +16,7 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
 | Yilmar David Murillo Jordan | ydmurilloj@eafit.edu.co | [Foto] | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
 | Samuel Orozco Valencia | sorozcov@eafit.edu.co | [Foto] | Desarrollador Frontend | UI/UX, React, canvas interactivo, render 3D |
 | Mariana Patiño Arboleda | mpatinoa1@eafit.edu.co | 
-<img width="1061" height="1280" alt="WhatsApp Image 2026-08-12 at 2 37 31 PM" src="https://github.com/user-attachments/assets/609bda32-6ad7-4d9a-8f89-f1e54006ca77" />
+<img width="60" height="60" alt="WhatsApp Image 2026-08-12 at 2 37 31 PM" src="https://github.com/user-attachments/assets/609bda32-6ad7-4d9a-8f89-f1e54006ca77" />
  | QA / Validación | Pruebas de funcionalidad, casos de prueba, validación con usuarios |
 
  
