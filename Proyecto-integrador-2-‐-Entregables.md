@@ -12,7 +12,7 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
  
 | Nombre Completo | Correo Institucional | Foto | Rol | Responsabilidades |
 |---|---|---|---|---|
-| Santiago Lafont Diaz| slafontd@eafit.edu.co | [<img width="1057" height="1377" alt="Image" src="https://github.com/user-attachments/assets/616032f6-44e3-4c95-8c92-b6e8e3b3bf8e" />] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
+| Santiago Lafont Diaz| slafontd@eafit.edu.co | [<img width="60" height="60" alt="Image" src="https://github.com/user-attachments/assets/616032f6-44e3-4c95-8c92-b6e8e3b3bf8e" />] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
 | Yilmar David Murillo Jordan | ydmurilloj@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-13 at 11 13 31 PM" src="https://github.com/user-attachments/assets/0f7fccd9-2ec9-413a-b910-46b1288668eb" /> | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
 | Samuel Orozco Valencia | sorozcov@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-13 at 9 20 22 PM" src="https://github.com/user-attachments/assets/03e1a7da-6ecc-4df8-a628-688d12afeae2" /> | Desarrollador Frontend | UI/UX, React, canvas interactivo, render 3D |
 | Mariana Patiño Arboleda | mpatinoa1@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-12 at 2 37 31 PM" src="https://github.com/user-attachments/assets/609bda32-6ad7-4d9a-8f89-f1e54006ca77" /> | QA / Validación | Pruebas de funcionalidad, casos de prueba, validación con usuarios |
