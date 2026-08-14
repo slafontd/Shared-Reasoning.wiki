@@ -12,7 +12,7 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
  
 | Nombre Completo | Correo Institucional | Foto | Rol | Responsabilidades |
 |---|---|---|---|---|
-| Santiago Lafont Diaz| correo1@eafit.edu.co | [Foto] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
+| Santiago Lafont Diaz| slafontd@eafit.edu.co | [<img width="1057" height="1377" alt="Image" src="https://github.com/user-attachments/assets/616032f6-44e3-4c95-8c92-b6e8e3b3bf8e" />] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
 | Yilmar David Murillo Jordan | ydmurilloj@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-13 at 11 13 31 PM" src="https://github.com/user-attachments/assets/0f7fccd9-2ec9-413a-b910-46b1288668eb" /> | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
 | Samuel Orozco Valencia | sorozcov@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-13 at 9 20 22 PM" src="https://github.com/user-attachments/assets/03e1a7da-6ecc-4df8-a628-688d12afeae2" /> | Desarrollador Frontend | UI/UX, React, canvas interactivo, render 3D |
 | Mariana Patiño Arboleda | mpatinoa1@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-12 at 2 37 31 PM" src="https://github.com/user-attachments/assets/609bda32-6ad7-4d9a-8f89-f1e54006ca77" /> | QA / Validación | Pruebas de funcionalidad, casos de prueba, validación con usuarios |
@@ -125,6 +125,16 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 # Sección 2 - Determinación de necesidades
 ## 2.1 Requisitos funcionales
 
+Los requisitos funcionales fueron obtenidos a partir de los requerimientos proporcionados por el product owner para la unificación de los sistemas Paralelo y Elektra.
+
+Para su refinamiento se utilizaron técnicas de Elicitación de Requerimientos:
+
+Análisis de los requerimientos proporcionados por el cliente.
+Análisis de los dos sistemas existentes (Paralelo y Elektra).
+Identificación de actores y roles: administrador, profesor y estudiante.
+Identificación de funcionalidades comunes y complementarias entre ambos sistemas.
+Clasificación de los requerimientos en épicas e historias de usuario.
+Definición de criterios de aceptación para cada historia de usuario.
 
 
 ## 2.2 Análisis de la competencia
@@ -189,5 +199,5 @@ La contenedorización (Frontend, API+IA, PostgreSQL, Logs) responde al requisito
 
 
 
-
+Evidencias de reuniones: https://drive.google.com/drive/folders/1S8vFvi_wfydEsojPVhImXIMYrPHnCMHJ?usp=sharing
 
