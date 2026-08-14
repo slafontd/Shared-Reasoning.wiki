@@ -128,8 +128,10 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 
 
 ## 2.2 Análisis de la competencia
-- Tinkercad circuits: esta aplicación ofrece circuitos virtuales, Arduino, simulaciones, tutoriales. El precio de está es gratis. La principal diferencia con nosotros es que no parte necesariamente de un esquemático para generar autamáticamente un montaje físico guiado.
+- Tinkercad circuits: esta aplicación ofrece circuitos virtuales, Arduino, simulaciones, tutoriales. El precio de está es gratis. La principal diferencia con nosotros es que no parte necesariamente de un esquemático para generar automáticamente un montaje físico guiado.
+
 -CircuitLab: es un editor de simulación de circuitos. El precio de la app está desde US$24/año Micro licencias académicas disponibles. Se diferencia de nosotros en que ellos tienen un enfoque más fuerte en esquemas/simulación no en guía educativa de montaje físico generada por IA.
+
 -Multisin Live: Ofrece esquemáticos y simulación SPICE online. El precio es gratis. Se diferencia a nosotros por que esta orientado principalmente a simulación, no a transformar automáticamente un esquema en una guía de protoboard mediante interacción Humano-IA.
 
 ---
@@ -143,6 +145,19 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 Link del backlog: https://github.com/users/slafontd/projects/8/views/1?layout=board
 
 ## 3.3 Sprint 1 planning
+Las historias de usuario ya están en el backlog con todo lo pedido en la entrega como los detalles de las historias de usuario con sus respectivos criterios de aceptación
+
+# Diseño de arquitectura
+
+## 4.1 Alcance
+
+## 4.2 Dimensiones del sistema y Requisitos no funcionales
+
+## 4.3 Modelado del dominio
+
+## 4.4 Descripción de los componentes
+
+## 4.5 Diagrama de componentes del sistema
 
 
 
