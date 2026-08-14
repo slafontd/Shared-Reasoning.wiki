@@ -13,7 +13,7 @@ Muchas personas afirman efectos positivos de la IA generativa sobre su proceso d
 | Nombre Completo | Correo Institucional | Foto | Rol | Responsabilidades |
 |---|---|---|---|---|
 | Santiago Lafont Diaz| correo1@eafit.edu.co | [Foto] | Líder Técnico / Arquitecto | Diseño de arquitectura, decisiones de tecnología, integración de módulos |
-| Yilmar David Murillo Jordan | ydmurilloj@eafit.edu.co | [Foto] | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
+| Yilmar David Murillo Jordan | ydmurilloj@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-13 at 11 13 31 PM" src="https://github.com/user-attachments/assets/0f7fccd9-2ec9-413a-b910-46b1288668eb" /> | Desarrollador Backend | Desarrollo de agentes, FastAPI, APIs REST, procesamiento de imágenes |
 | Samuel Orozco Valencia | sorozcov@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-13 at 9 20 22 PM" src="https://github.com/user-attachments/assets/03e1a7da-6ecc-4df8-a628-688d12afeae2" /> | Desarrollador Frontend | UI/UX, React, canvas interactivo, render 3D |
 | Mariana Patiño Arboleda | mpatinoa1@eafit.edu.co | <img width="60" height="60" alt="WhatsApp Image 2026-08-12 at 2 37 31 PM" src="https://github.com/user-attachments/assets/609bda32-6ad7-4d9a-8f89-f1e54006ca77" /> | QA / Validación | Pruebas de funcionalidad, casos de prueba, validación con usuarios |
 
@@ -132,7 +132,9 @@ Ingenieros, técnicos de campo, makers y hobbyistas los cuales tienen un nivel i
 -CircuitLab: es un editor de simulación de circuitos. El precio de la app está desde US$24/año Micro licencias académicas disponibles. Se diferencia de nosotros en que ellos tienen un enfoque más fuerte en esquemas/simulación no en guía educativa de montaje físico generada por IA.
 -Multisin Live: Ofrece esquemáticos y simulación SPICE online. El precio es gratis. Se diferencia a nosotros por que esta orientado principalmente a simulación, no a transformar automáticamente un esquema en una guía de protoboard mediante interacción Humano-IA.
 
-#Sección 3 - User story mapping y Backlog del producto
+---
+
+# Sección 3 - User story mapping y Backlog del producto
 
 ## 3.1 Story mapping
 
