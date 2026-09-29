@@ -5,6 +5,7 @@
 ## 1.1 Descripción
 
 Plataforma orientada a facilitar y estudiar la interacción de estudiantes con inteligencia artificial durante procesos de aprendizaje, razonamiento y resolución de problemas, con un enfoque en la electrónica. Permite al usuario interactuar con un sistema a través del aprendizaje de la electrónica, mediante análisis de circuitos y uso de IA como herramienta de apoyo. También, busca recopilar datos sobre el uso del sistema.
+
 ---
  
 ## 1.2 Misión y Visión.
@@ -12,6 +13,7 @@ Plataforma orientada a facilitar y estudiar la interacción de estudiantes con i
 Misión: Facilitar el uso de IA como herramienta de apoyo, mientras se generan datos que permitan estudiar estas interacciones.
 
 Visión: Usar la plataforma como recurso para el aprendizaje, así como dotar un entorno controlado para estudiar la forma en que los estudiantes se desenvuelven con sistemas inteligentes en un contexto educativo.
+
 ---
 
 # Sección 2 - Análisis del mercado
