@@ -24,7 +24,7 @@ El mercado de la plataforma converge en 3 áreas:
 - Educación.
 - Paradigma de interación Humano - IA.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/26b5f735-6ebd-4c6f-b3d8-15e2261d47ae" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/26b5f735-6ebd-4c6f-b3d8-15e2261d47ae" />
 
 
 ## 2.2 Análisis de la competencia
