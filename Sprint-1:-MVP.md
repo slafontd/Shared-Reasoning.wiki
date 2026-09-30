@@ -82,62 +82,87 @@ Son usuarios potenciales de la plataforma y pueden utilizar la IA para:
 | **Usuarios** | Estudiantes, profesores, investigadores y profesionales |
 | **Beneficiarios** | Investigadores e instituciones que necesitan comprender las interacciones |
 
+En las gráficas de la sección 2, punto 1, se puede evidenciar que la IA generativa ya tiene bastante presencia en el área de la educación, especialmente en Colombia, donde solo un 6% de los estudiantes encuestados reporta no hacer uso de estas herramientas como apoyo en sus actividades académicas, según los datos recolectados por PISA. Esto supone la necesidad de estudiar cómo se están utilizando estos sistemas, y cómo los estudiantes están interactuando con ellos.
+Para investigadores, la necesidad está relacionada con disponer de información que permita estudiar sistemáticamente el comportamiento de las personas durante su interacción con sistemas de IA.
 
 
 ---
 
-# Sección 3 - User story mapping y Backlog del producto
+# Sección 3 - Producto o servicio
 
-## 3.1 Story mapping
-<img width="1497" height="545" alt="image" src="https://github.com/user-attachments/assets/fbce7a35-883f-4764-a7b6-8829e85cb9b3" />
+## 3.1 Descripción del producto o servicio
+Shared Reasoning es una plataforma de interacción humano–IA que permite a los usuarios utilizar sistemas de inteligencia artificial como apoyo durante actividades de aprendizaje, razonamiento y resolución de problemas del área de la electrónica.
 
+El producto se estructura alrededor de dos componentes principales:
 
-## 3.2 Backlog
-Link del backlog: https://github.com/users/slafontd/projects/8/views/1?layout=board
+# Interacción con inteligencia artificial
 
-## 3.3 Sprint 1 planning
-Las historias de usuario ya están en el backlog con todo lo pedido en la entrega como los detalles de las historias de usuario con sus respectivos criterios de aceptación
+El usuario puede interactuar con la IA mediante conversaciones y una guía generada para armar un circuito electrónico, a partir de un plano que suba el usuario..
 
-# Diseño de arquitectura
+Análisis de la interacción
 
-## 4.1 Alcance
-El MVP cubre el flujo completo de una plataforma educativa asistida por IA: acceso diferenciado para estudiantes y profesores/admin desde una interfaz web (React, Vite, TypeScript), gestión de cursos y progreso, un canvas interactivo (Konva) para visualizar esquemas, un backend en FastAPI que centraliza autenticación, lógica de dominio y procesamiento, y una capa de IA (LangChain/LangGraph) que ofrece tutoría personalizada mediante RAG sobre contenido embebido en PostgreSQL.
-No incluye, en esta primera versión, módulos externos a lo representado en el diagrama (pagos, apps móviles nativas u otras integraciones fuera de Google GenAI/OpenAI).
+Además de permitir la interacción, el proyecto tiene como propósito recopilar información que permita estudiar el comportamiento de la interacción entre el usuario y la IA, y las muestra a través de métricas de uso.
 
+# Funcionalidades
 
-## 4.2 Dimensiones del sistema y Requisitos no funcionales
-Usuarios: dos roles principales, Estudiante y Profesor/Admin, con permisos diferenciados gestionados por Auth & Roles.
-Tiempos esperados: respuestas de API REST en el orden de cientos de milisegundos; las peticiones que involucran IA (Tutor IA, RAG, modelos multimodales) pueden tomar más tiempo por depender de servicios externos (Google GenAI/OpenAI).
-Carga: el sistema debe soportar múltiples sesiones concurrentes de estudiantes trabajando sobre cursos y canvas al mismo tiempo, con picos en horarios de clase.
-Seguridad: autenticación basada en JWT y Supabase Auth; validación de roles antes de acceder a la lógica de dominio.
-Escalabilidad: arquitectura contenedorizada (Docker/Compose) que permite escalar de forma independiente el frontend, el backend+IA y la base de datos.
-Usabilidad: interfaz educativa unificada (cursos, progreso, chat) más un canvas visual para esquemas.
-Disponibilidad/Observabilidad: contenedor dedicado de logs y monitoreo para trazabilidad del sistema
+Entre las funcionalidades contempladas por el proyecto se encuentran:
 
+Interacción conversacional con IA.
+- Generación de guía.
+- Trabajo con información y documentos.
+- Procesamiento de información.
+- Registro de información relacionada con las interacciones.
+- Generación de métricas para el estudio de la interacción (tiempo de respuesta, uso de tokens, tiempo de uso, etc).
 
-## 4.3 Modelado del dominio
-Entidades principales del negocio: Usuario (con rol Estudiante o Profesor/Admin), Curso, Progreso (asociado a Usuario y Curso), Esquema (representación visual gestionada por el Canvas Konva), Tarea (generada en el módulo de Procesamiento), Sesión de Chat/Tutoría IA (interacción entre Usuario y Tutor IA), y Documento/Embedding (contenido indexado vía pgvector para el RAG).
-Relaciones clave: un Usuario tiene un rol y accede a varios Cursos; cada Curso agrupa Progreso y Esquemas; el Tutor IA consume el histórico de Progreso y los Embeddings relacionados al Curso para dar feedback contextualizado.
-
-## 4.4 Descripción de los componentes
-Frontend (React, Vite, TS): Interfaz educativa (cursos, progreso, chat) y Canvas Konva (React-Konva) para esquemas.
-Backend (Python, FastAPI): API Gateway REST (routers/Pydantic) → Auth & Roles (JWT, Supabase Auth) → Dominio educativo (usuarios, cursos, progreso) → Procesamiento (esquemas, render, tareas).
-Capa de IA (LangChain, LangGraph): Orquestador LangGraph (agentes, estado, tools) → Tutor IA (orientación y feedback); en paralelo, RAG & Embeddings (pgvector, chunking) → Modelos multimodales (Google GenAI/OpenAI).
-Capa de Datos (PostgreSQL, Supabase): SQLAlchemy ORM (modelos, Alembic) → PostgreSQL (usuarios, progreso) y Supabase (storage, auth).
-Despliegue (Docker/Compose): contenedor de Frontend, contenedor de API+IA, contenedor de PostgreSQL y contenedor de Logs & Monitoreo.
+El sistema busca comprender y medir cómo el usuario hace uso de él, no solo las respuestas que genera, por lo que se basa en el siguiente flujo:
+Usuario > Análisis > Guía > Datos > Métricas. Así, permite hacer el respectivo estudio de la interacción del estudiante.
 
 
-## 4.5 Diagrama de componentes del sistema
+## 3.2 Propuesta de valor
+# 1. Facilitar la interacción
 
-<img width="833" height="751" alt="image" src="https://github.com/user-attachments/assets/12972998-31f7-409a-97db-fcfd881a9170" />
+Proporciona un entorno donde los usuarios pueden utilizar IA durante el aprendizaje del área de electrónica.
+
+# 2. Medir la interacción
+
+Permite generar información y métricas relacionadas con el proceso de interacción.
+
+# 3. Apoyar la investigación
+
+Los datos obtenidos pueden servir como base para investigaciones sobre interacción humano–IA y uso de IA en educación.
+
+# 4. Mejorar las experiencias de interacción
+
+El análisis de las interacciones puede ayudar a identificar oportunidades para diseñar experiencias más adecuadas entre las personas y los sistemas de inteligencia artificial.
 
 
-se optó por una arquitectura en capas con procesamiento en paralelo desde el backend hacia IA y Datos, evitando que las consultas de dominio dependan directamente de la disponibilidad de los modelos de IA.
-La conexión cruzada vía pgvector entre RAG y PostgreSQL permite reutilizar la misma base de datos relacional para búsquedas vectoriales, reduciendo la complejidad operativa (no se requiere una base de datos vectorial separada).
-La contenedorización (Frontend, API+IA, PostgreSQL, Logs) responde al requisito no funcional de escalabilidad y disponibilidad, permitiendo reiniciar o escalar cada pieza sin afectar a las demás.
+---
+
+
+# Sección 4: Casos de prueba
+## 4.1 Diseño de casos de prueba
+
+Los casos de prueba se diseñaron en el siguiente documento: https://docs.google.com/spreadsheets/d/1pEgLVreG2PR-0uuYLNu17-vH93NxkuR2/edit?usp=sharing&ouid=110212089404235219625&rtpof=true&sd=true
+
+
+## 4.2 Ejecución de pruebas y Reporte de Errores
+...
+
+
+## 4.3 Conexión HU-CA-CP-Errores
+...
+
+
+---
+
+
+## Fuentes
 
 
 
+---
 
-Evidencias de reuniones: https://drive.google.com/drive/folders/1S8vFvi_wfydEsojPVhImXIMYrPHnCMHJ?usp=sharing
+
+
+## Evidencias de reuniones: https://drive.google.com/drive/folders/1S8vFvi_wfydEsojPVhImXIMYrPHnCMHJ?usp=sharing
 
