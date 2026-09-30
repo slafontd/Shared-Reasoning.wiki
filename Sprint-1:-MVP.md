@@ -76,18 +76,11 @@ Son usuarios potenciales de la plataforma y pueden utilizar la IA para:
 
 ## 2.3 Clientes objetivo
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Categoría | Ejemplos
--- | --
-Clientes potenciales | Universidades, instituciones educativas, grupos de investigación
-Usuarios | Estudiantes, profesores, investigadores y profesionales
-Beneficiarios | Investigadores e instituciones que necesitan comprender las interacciones
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Categoría | Ejemplos |
+|---|---|
+| **Clientes potenciales** | Universidades, instituciones educativas, grupos de investigación |
+| **Usuarios** | Estudiantes, profesores, investigadores y profesionales |
+| **Beneficiarios** | Investigadores e instituciones que necesitan comprender las interacciones |
 
 
 
