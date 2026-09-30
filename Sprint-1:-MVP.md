@@ -36,9 +36,9 @@ UNESCO recomienda tener en cuenta aspectos como la privacidad, diseño pedagógi
 A partir de estos datos, se ve una necesidad no solo para involucrar el uso de la IA en un entorno académico, sino también estudiar la interacción de usuarios con un sistema.
 
 
-## 2.2 Segmentación del mercado
+# 2.2 Segmentación del mercado
 
-# Segmento 1: Universidades e instituciones educativas
+## Segmento 1: Universidades e instituciones educativas
 
 Estas organizaciones pueden estar interesadas en comprender cómo sus estudiantes utilizan herramientas de IA dentro de procesos de aprendizaje.
 
@@ -49,7 +49,7 @@ Necesidades principales:
 - Evaluar experiencias de aprendizaje apoyadas por IA.
 - Comprender el comportamiento de los estudiantes frente a estas tecnologías.
 
-# Segmento 2: Grupos de investigación
+## Segmento 2: Grupos de investigación
 
 Incluye investigadores y grupos relacionados con: inteligencia artificial, interacción humano–computador, interacción humano–IA, ciencia de datos, etc.
 
@@ -61,7 +61,7 @@ Necesidades principales:
 - Evaluar diferentes formas de interacción con IA.
 - Obtener métricas para sus investigaciones.
 
-# Segmento 3: Estudiantes y profesionales
+## Segmento 3: Estudiantes y profesionales
 
 Son usuarios potenciales de la plataforma y pueden utilizar la IA para:
 
@@ -95,7 +95,7 @@ Shared Reasoning es una plataforma de interacción humano–IA que permite a los
 
 El producto se estructura alrededor de dos componentes principales:
 
-# Interacción con inteligencia artificial
+## Interacción con inteligencia artificial
 
 El usuario puede interactuar con la IA mediante conversaciones y una guía generada para armar un circuito electrónico, a partir de un plano que suba el usuario..
 
@@ -103,7 +103,7 @@ Análisis de la interacción
 
 Además de permitir la interacción, el proyecto tiene como propósito recopilar información que permita estudiar el comportamiento de la interacción entre el usuario y la IA, y las muestra a través de métricas de uso.
 
-# Funcionalidades
+## Funcionalidades
 
 Entre las funcionalidades contempladas por el proyecto se encuentran:
 
@@ -118,20 +118,20 @@ El sistema busca comprender y medir cómo el usuario hace uso de él, no solo la
 Usuario > Análisis > Guía > Datos > Métricas. Así, permite hacer el respectivo estudio de la interacción del estudiante.
 
 
-## 3.2 Propuesta de valor
-# 1. Facilitar la interacción
+# 3.2 Propuesta de valor
+## 1. Facilitar la interacción
 
 Proporciona un entorno donde los usuarios pueden utilizar IA durante el aprendizaje del área de electrónica.
 
-# 2. Medir la interacción
+## 2. Medir la interacción
 
 Permite generar información y métricas relacionadas con el proceso de interacción.
 
-# 3. Apoyar la investigación
+## 3. Apoyar la investigación
 
 Los datos obtenidos pueden servir como base para investigaciones sobre interacción humano–IA y uso de IA en educación.
 
-# 4. Mejorar las experiencias de interacción
+## 4. Mejorar las experiencias de interacción
 
 El análisis de las interacciones puede ayudar a identificar oportunidades para diseñar experiencias más adecuadas entre las personas y los sistemas de inteligencia artificial.
 
@@ -156,7 +156,7 @@ Los casos de prueba se diseñaron en el siguiente documento: https://docs.google
 ---
 
 
-## Fuentes
+# Fuentes
 
 
 
@@ -164,5 +164,5 @@ Los casos de prueba se diseñaron en el siguiente documento: https://docs.google
 
 
 
-## Evidencias de reuniones: https://drive.google.com/drive/folders/1S8vFvi_wfydEsojPVhImXIMYrPHnCMHJ?usp=sharing
+# Evidencias de reuniones: https://drive.google.com/drive/folders/1S8vFvi_wfydEsojPVhImXIMYrPHnCMHJ?usp=sharing
 
