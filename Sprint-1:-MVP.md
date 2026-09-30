@@ -24,15 +24,72 @@ El mercado de la plataforma converge en 3 áreas:
 - Educación.
 - Paradigma de interación Humano - IA.
 
+Tendencias:
+
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/26b5f735-6ebd-4c6f-b3d8-15e2261d47ae" />
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5a20eaa9-11d5-4da2-9bd0-1fec905e8199" />
 
-## 2.2 Análisis de la competencia
-- Tinkercad circuits: esta aplicación ofrece circuitos virtuales, Arduino, simulaciones, tutoriales. El precio de está es gratis. La principal diferencia con nosotros es que no parte necesariamente de un esquemático para generar automáticamente un montaje físico guiado.
 
--CircuitLab: es un editor de simulación de circuitos. El precio de la app está desde US$24/año Micro licencias académicas disponibles. Se diferencia de nosotros en que ellos tienen un enfoque más fuerte en esquemas/simulación no en guía educativa de montaje físico generada por IA.
+Estas gráficas indican que el uso de IA en el ámbito educativo, ya hace parte de la cotidianidad. La OECD Digital Education Outlook 2026 da a conocer que la IA está generando un cambio en la educación, y se plantean formas de hacer uso eficaz de estas herramientas.
+UNESCO recomienda tener en cuenta aspectos como la privacidad, diseño pedagógico, inclusión, etc.
+A partir de estos datos, se ve una necesidad no solo para involucrar el uso de la IA en un entorno académico, sino también estudiar la interacción de usuarios con un sistema.
 
--Multisin Live: Ofrece esquemáticos y simulación SPICE online. El precio es gratis. Se diferencia a nosotros por que esta orientado principalmente a simulación, no a transformar automáticamente un esquema en una guía de protoboard mediante interacción Humano-IA.
+
+## 2.2 Segmentación del mercado
+
+Segmento 1: Universidades e instituciones educativas
+
+Estas organizaciones pueden estar interesadas en comprender cómo sus estudiantes utilizan herramientas de IA dentro de procesos de aprendizaje.
+
+Necesidades principales:
+
+- Analizar el uso de IA por parte de los estudiantes.
+- Desarrollar nuevas estrategias educativas.
+- Evaluar experiencias de aprendizaje apoyadas por IA.
+- Comprender el comportamiento de los estudiantes frente a estas tecnologías.
+
+Segmento 2: Grupos de investigación
+
+Incluye investigadores y grupos relacionados con: inteligencia artificial, interacción humano–computador, interacción humano–IA, ciencia de datos, etc.
+
+Necesidades principales:
+
+- Realizar experimentos.
+- Obtener datos de interacción.
+- Analizar el comportamiento de los usuarios.
+- Evaluar diferentes formas de interacción con IA.
+- Obtener métricas para sus investigaciones.
+
+Segmento 3: Estudiantes y profesionales
+
+Son usuarios potenciales de la plataforma y pueden utilizar la IA para:
+
+- aprender
+- investigar
+- resolver problemas
+- analizar información
+- trabajar con documentos
+- generar ideas
+- recibir apoyo durante procesos de razonamiento.
+
+
+## 2.3 Clientes objetivo
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Categoría | Ejemplos
+-- | --
+Clientes potenciales | Universidades, instituciones educativas, grupos de investigación
+Usuarios | Estudiantes, profesores, investigadores y profesionales
+Beneficiarios | Investigadores e instituciones que necesitan comprender las interacciones
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
 
 ---
 
