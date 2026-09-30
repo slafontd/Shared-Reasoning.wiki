@@ -38,7 +38,7 @@ A partir de estos datos, se ve una necesidad no solo para involucrar el uso de l
 
 ## 2.2 Segmentación del mercado
 
-Segmento 1: Universidades e instituciones educativas
+# Segmento 1: Universidades e instituciones educativas
 
 Estas organizaciones pueden estar interesadas en comprender cómo sus estudiantes utilizan herramientas de IA dentro de procesos de aprendizaje.
 
@@ -49,7 +49,7 @@ Necesidades principales:
 - Evaluar experiencias de aprendizaje apoyadas por IA.
 - Comprender el comportamiento de los estudiantes frente a estas tecnologías.
 
-Segmento 2: Grupos de investigación
+# Segmento 2: Grupos de investigación
 
 Incluye investigadores y grupos relacionados con: inteligencia artificial, interacción humano–computador, interacción humano–IA, ciencia de datos, etc.
 
@@ -61,7 +61,7 @@ Necesidades principales:
 - Evaluar diferentes formas de interacción con IA.
 - Obtener métricas para sus investigaciones.
 
-Segmento 3: Estudiantes y profesionales
+# Segmento 3: Estudiantes y profesionales
 
 Son usuarios potenciales de la plataforma y pueden utilizar la IA para:
 
