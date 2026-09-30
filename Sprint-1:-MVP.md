@@ -158,6 +158,12 @@ Los casos de prueba se diseñaron en el siguiente documento: https://docs.google
 
 # Fuentes
 
+- (N.d.-c). Oecd.org. Retrieved September 20, 2026, from https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/colombia_d64a60a2-en.html
+- (N.d.). Oecd.org. Retrieved September 20, 2026, from https://www.oecd.org/en/topics/generative-ai.html
+- (N.d.-c). Oecd.org. Retrieved September 20, 2026, from https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html
+- Miao, FengchunUNESCOHolmes, & Wayne. (2024, April 4). Guía para el uso de IA generativa en educación e investigación. UNESCO. Unesco.org. https://www.unesco.org/es/articles/guia-para-el-uso-de-ia-generativa-en-educacion-e-investigacion
+
+
 
 
 ---
