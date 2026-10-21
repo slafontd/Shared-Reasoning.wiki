@@ -8,22 +8,24 @@
 
 #### 4.1 Presupuesto de preoperación
 
-Paralelo fue recibido con un desarrollo previo. Por ello, el presupuesto de preoperación de este sprint se enfoca en el esfuerzo estimado para **revisar, integrar y unificar dos programas existentes**, realizar ajustes y validar el funcionamiento conjunto; no representa el costo histórico de desarrollar toda la aplicación desde cero.
+La preoperación de Paralelo contempla el esfuerzo estimado para revisar, integrar y unificar dos programas existentes, realizar ajustes, ejecutar pruebas y preparar la entrega del MVP.
 
-Se propone una tarifa académica de referencia de **$25.000 COP por hora** y una dedicación estimada de 76 horas.
+Para el cálculo se utiliza una tarifa académica de referencia de **$15.000 COP por hora**, considerando un equipo de cuatro estudiantes de sexto semestre de Ingeniería de Sistemas.
 
-| Actividad de integración | Horas estimadas | Tarifa de referencia | Subtotal estimado |
+| Actividad de integración | Horas estimadas | Tarifa por hora (COP) | Subtotal (COP) |
 |---|---:|---:|---:|
-| Revisión de los dos programas existentes | 6 | $25.000/h | $150.000 |
-| Análisis de compatibilidad y planificación de la integración | 8 | $25.000/h | $200.000 |
-| Unificación del backend y componentes compartidos | 20 | $25.000/h | $500.000 |
-| Integración del frontend y conexión entre componentes | 16 | $25.000/h | $400.000 |
-| Configuración y ajustes de integración | 8 | $25.000/h | $200.000 |
-| Pruebas de funcionamiento y corrección de errores | 12 | $25.000/h | $300.000 |
-| Documentación y preparación de la entrega | 6 | $25.000/h | $150.000 |
-| **TOTAL DE PREOPERACIÓN ESTIMADO** | **76** |  | **$1.900.000 COP** |
+| Revisión de los dos programas existentes | 6 | $15.000 | $90.000 |
+| Análisis de compatibilidad y planificación | 8 | $15.000 | $120.000 |
+| Unificación del backend y componentes compartidos | 20 | $15.000 | $300.000 |
+| Integración del frontend y conexión entre componentes | 16 | $15.000 | $240.000 |
+| Configuración y ajustes de integración | 8 | $15.000 | $120.000 |
+| Pruebas de funcionamiento y corrección de errores | 12 | $15.000 | $180.000 |
+| Documentación y preparación de la entrega | 6 | $15.000 | $90.000 |
+| **TOTAL DE PREOPERACIÓN ESTIMADO** | **76** | | **$1.140.000 COP** |
 
-**Supuestos y alcance:** las horas son una distribución de referencia para cuantificar el esfuerzo de integración. No son un registro de horas efectivamente trabajadas ni representan necesariamente pagos realizados. La tarifa se usa como supuesto académico y debe identificarse como tal. El valor no incluye el costo histórico del desarrollo previo de los programas ni desembolsos que no hayan sido confirmados.
+**Supuestos del cálculo:** las 76 horas corresponden al esfuerzo total estimado del equipo, no a las horas individuales de cada integrante. La tarifa de $15.000 COP por hora es un supuesto académico utilizado para valorar el trabajo de integración; no corresponde a un salario oficial ni a pagos efectivamente realizados.
+
+Este presupuesto representa únicamente el esfuerzo estimado de integración del proyecto recibido. No incluye el costo histórico del desarrollo previo de los programas.
 
 #### 4.2 Presupuesto de operación — costos fijos
 
