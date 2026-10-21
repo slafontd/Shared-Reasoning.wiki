@@ -151,57 +151,81 @@ Las mitigaciones son propuestas hasta que exista evidencia de implementación.
 
 ## 2. Estrategia y casos de pruebas automáticas
 
-### 2.1 Estrategia de pruebas
+### 2.1 Alcance de las pruebas
 
-En el Sprint 2 se limita el alcance documentado a las historias que el equipo reportó como completadas: **US15 Consultar ejercicios, US16 Actualizar ejercicio y US21 Recibir orientación sobre el montaje**. Se definen al menos dos escenarios por historia: un camino esperado y un camino alternativo. Los casos descritos son la especificación para automatizar; no se consideran ejecutados ni aprobados hasta que se implementen y corran en el entorno de pruebas.
+Se reemplaza el conjunto anterior de casos de prueba por las historias que aparecen en las capturas del tablero de Shared-Reasoning:
+
+- **US12 — Buscar curso mediante código** (Shared-Reasoning #15).
+- **US13 — Inscribirse a un curso** (Shared-Reasoning #16).
+- **US14 — Crear ejercicio** (Shared-Reasoning #18).
+- **US15 — Consultar ejercicios** (Shared-Reasoning #19).
+- **US17 — Eliminar ejercicio** (Shared-Reasoning #21).
+
+Se definen dos escenarios por historia: un camino feliz y un camino alternativo. Los pasos y resultados se deben contrastar con los criterios de aceptación y las validaciones realmente implementadas. Las capturas confirman los nombres de las historias, pero no muestran todos sus criterios de aceptación; por ello, los escenarios siguientes son una base para adaptar antes de automatizar. Todos los casos están pendientes de ejecución y no se consideran aprobados hasta contar con resultados y evidencia.
+
+### 2.2 Estrategia por funcionalidad
 
 | Funcionalidad | Tipo de prueba sugerido | Justificación |
 |---|---|---|
-| US15 — Consultar ejercicios | Integración y E2E | Comprobar que la interfaz recupera y muestra ejercicios disponibles, y maneja correctamente una lista vacía o ausencia de resultados. |
-| US16 — Actualizar ejercicio | Unitarias, integración y E2E | Verificar persistencia de cambios válidos y manejo de datos inválidos o de un ejercicio no disponible/no autorizado. |
-| US21 — Recibir orientación sobre el montaje | Integración y escenarios | Comprobar que la orientación utiliza el contexto del montaje y que una consulta sin contexto suficiente produce un manejo controlado. |
+| US12 — Buscar curso mediante código | Integración y E2E | Verificar que se encuentre el curso correcto con un código válido y que se maneje un código inexistente o inválido. |
+| US13 — Inscribirse a un curso | Integración y E2E | Comprobar que una inscripción válida quede registrada y que se controlen códigos o condiciones de inscripción no válidos. |
+| US14 — Crear ejercicio | Integración y E2E | Verificar que un ejercicio válido se cree y que se manejen datos incompletos o inválidos. |
+| US15 — Consultar ejercicios | Integración y E2E | Verificar la consulta de ejercicios existentes y el manejo de un listado vacío. |
+| US17 — Eliminar ejercicio | Integración y E2E | Comprobar que se elimine el ejercicio seleccionado y que se manejen registros inexistentes o acciones no permitidas. |
 
-Para las funciones que dependen de modelos de IA, conviene usar respuestas simuladas en pruebas automatizadas repetibles y realizar verificaciones con el proveedor real de manera controlada. Las pruebas deben adaptarse a los criterios de aceptación y al comportamiento existente del MVP.
+### 2.3 Casos de prueba
 
-### 2.2 Casos de prueba
-
-#### US15 — Consultar ejercicios
-
-| ID | Escenario | Precondiciones | Pasos | Resultado esperado | Tipo | Estado |
-|---|---|---|---|---|---|---|
-| TC-US15-01 | Consultar ejercicios disponibles | Hay ejercicios de prueba disponibles y el usuario tiene acceso. | 1. Abrir la sección de ejercicios. 2. Solicitar o cargar el listado. | La aplicación muestra los ejercicios disponibles con la información definida por la interfaz, sin duplicados inesperados ni error. | Camino feliz | Pendiente |
-| TC-US15-02 | Consultar cuando no hay ejercicios disponibles | El usuario tiene acceso, pero el conjunto de prueba no contiene ejercicios. | 1. Abrir la sección de ejercicios. 2. Cargar el listado vacío. | La aplicación presenta un estado vacío comprensible y no falla ni muestra datos ficticios. | Camino alternativo | Pendiente |
-
-#### US16 — Actualizar ejercicio
+#### US12 — Buscar curso mediante código (Shared-Reasoning #15)
 
 | ID | Escenario | Precondiciones | Pasos | Resultado esperado | Tipo | Estado |
 |---|---|---|---|---|---|---|
-| TC-US16-01 | Actualizar un ejercicio con datos válidos | Existe un ejercicio editable y el usuario tiene permiso. | 1. Abrir el ejercicio. 2. Modificar uno o más campos permitidos. 3. Guardar. 4. Volver a consultar el ejercicio. | Los cambios válidos se guardan y se muestran al consultar de nuevo el ejercicio. | Camino feliz | Pendiente |
-| TC-US16-02 | Intentar actualizar con datos inválidos o ejercicio no disponible | Se prepara un dato inválido según las reglas del formulario o un identificador inexistente/no autorizado. | 1. Abrir la edición. 2. Introducir el dato inválido o usar el registro no disponible. 3. Intentar guardar. | El sistema rechaza la actualización o informa que el registro no está disponible, conserva la integridad de los datos y no comunica éxito falsamente. | Camino alternativo | Pendiente |
+| TC-US12-01 | Buscar un curso con código válido | Existe un curso de prueba con código conocido y el usuario puede acceder a la búsqueda. | 1. Abrir la búsqueda de cursos. 2. Ingresar el código válido. 3. Ejecutar la búsqueda. | La aplicación muestra el curso asociado al código ingresado y presenta la información disponible del curso correcto. | Camino feliz | Pendiente de ejecución |
+| TC-US12-02 | Buscar un curso con código inexistente o inválido | El usuario puede acceder a la búsqueda y se dispone de un código que no corresponde a un curso. | 1. Abrir la búsqueda. 2. Ingresar el código inexistente o inválido. 3. Ejecutar la búsqueda. | La aplicación informa que no encontró un curso o señala la validación correspondiente, sin fallar ni mostrar un curso incorrecto. | Camino alternativo | Pendiente de ejecución |
 
-> Ajustar TC-US16-02 al comportamiento realmente implementado: si la aplicación no tiene validaciones específicas para ciertos campos, documentar solo las reglas que sí existan.
-
-#### US21 — Recibir orientación sobre el montaje
+#### US13 — Inscribirse a un curso (Shared-Reasoning #16)
 
 | ID | Escenario | Precondiciones | Pasos | Resultado esperado | Tipo | Estado |
 |---|---|---|---|---|---|---|
-| TC-US21-01 | Solicitar orientación con contexto suficiente | Hay un circuito, esquema o guía de montaje cargada; el servicio de orientación está disponible o se usa una respuesta simulada. | 1. Abrir la función de orientación/chat. 2. Formular una pregunta concreta sobre un paso o conexión del montaje. 3. Enviar la consulta. | La aplicación devuelve orientación relacionada con el contexto disponible y presenta la respuesta sin errores inesperados. | Camino feliz | Pendiente |
-| TC-US21-02 | Solicitar orientación sin contexto suficiente o ante un error controlado | No hay montaje cargado o se configura una respuesta simulada de error/insuficiencia de contexto. | 1. Abrir la función de orientación. 2. Enviar una pregunta sin contexto suficiente o activar el escenario de error. | El sistema solicita información adicional o informa la limitación de forma controlada; no presenta una respuesta como validada si no tiene contexto suficiente. | Camino alternativo | Pendiente |
+| TC-US13-01 | Inscribirse a un curso disponible | Existe un curso disponible y el usuario cumple las condiciones de inscripción. | 1. Abrir la opción de inscripción. 2. Seleccionar o identificar el curso según el flujo implementado. 3. Confirmar la inscripción. | La aplicación registra la inscripción y muestra una confirmación o el estado de inscripción correspondiente. | Camino feliz | Pendiente de ejecución |
+| TC-US13-02 | Intentar inscribirse con un código inválido o en condiciones no permitidas | Se prepara un código de curso inexistente o una condición que, según las reglas implementadas, impide la inscripción. | 1. Iniciar el flujo de inscripción. 2. Ingresar el código inválido o seleccionar la condición de prueba. 3. Intentar confirmar. | La aplicación no registra una inscripción inválida y comunica el motivo o la validación correspondiente. Ajustar el escenario a las reglas reales del sistema. | Camino alternativo | Pendiente de ejecución |
 
-### 2.3 Registro de ejecución
+#### US14 — Crear ejercicio (Shared-Reasoning #18)
+
+| ID | Escenario | Precondiciones | Pasos | Resultado esperado | Tipo | Estado |
+|---|---|---|---|---|---|---|
+| TC-US14-01 | Crear un ejercicio con información válida | El usuario tiene acceso a la función y dispone de los campos requeridos. | 1. Abrir la opción para crear un ejercicio. 2. Completar los campos obligatorios con información válida. 3. Guardar. 4. Consultar el registro creado si la interfaz lo permite. | El ejercicio se crea correctamente y aparece disponible con la información ingresada. | Camino feliz | Pendiente de ejecución |
+| TC-US14-02 | Intentar crear un ejercicio con información incompleta o inválida | La función está disponible y se conoce una regla de validación real del formulario. | 1. Abrir la opción para crear un ejercicio. 2. Omitir un campo obligatorio o ingresar un valor inválido. 3. Intentar guardar. | La aplicación informa la validación y no crea un registro inválido. Adaptar el caso a las validaciones que realmente existan. | Camino alternativo | Pendiente de ejecución |
+
+#### US15 — Consultar ejercicios (Shared-Reasoning #19)
+
+| ID | Escenario | Precondiciones | Pasos | Resultado esperado | Tipo | Estado |
+|---|---|---|---|---|---|---|
+| TC-US15-01 | Consultar ejercicios disponibles | Hay ejercicios de prueba disponibles y el usuario tiene acceso. | 1. Abrir la sección de ejercicios. 2. Solicitar o cargar el listado. | La aplicación muestra los ejercicios disponibles con la información definida por la interfaz y sin errores inesperados. | Camino feliz | Pendiente de ejecución |
+| TC-US15-02 | Consultar cuando no hay ejercicios disponibles | El usuario tiene acceso, pero el conjunto de prueba no contiene ejercicios. | 1. Abrir la sección de ejercicios. 2. Cargar el listado vacío. | La aplicación presenta un estado vacío comprensible y no falla ni muestra datos ficticios. | Camino alternativo | Pendiente de ejecución |
+
+#### US17 — Eliminar ejercicio (Shared-Reasoning #21)
+
+| ID | Escenario | Precondiciones | Pasos | Resultado esperado | Tipo | Estado |
+|---|---|---|---|---|---|---|
+| TC-US17-01 | Eliminar un ejercicio existente | Existe un ejercicio de prueba y el usuario tiene permiso para eliminarlo. | 1. Abrir el listado de ejercicios. 2. Seleccionar el ejercicio. 3. Ejecutar la acción de eliminar y confirmar si la interfaz lo solicita. 4. Actualizar o consultar el listado. | El ejercicio deja de aparecer en el listado o queda marcado como eliminado, conforme al comportamiento definido por la aplicación. | Camino feliz | Pendiente de ejecución |
+| TC-US17-02 | Intentar eliminar un ejercicio inexistente o sin permiso | Se prepara un identificador inexistente o un usuario sin permiso, de acuerdo con las reglas implementadas. | 1. Intentar acceder a la acción de eliminación con la condición preparada. 2. Ejecutar la solicitud. | La aplicación informa que el registro no existe o que la acción no está permitida; no elimina otro registro ni genera un error no controlado. | Camino alternativo | Pendiente de ejecución |
+
+### 2.4 Registro de ejecución
 
 | Caso | Estado | Resultado obtenido | Evidencia |
 |---|---|---|---|
+| TC-US12-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US12-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US13-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US13-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US14-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US14-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
 | TC-US15-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
 | TC-US15-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US16-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US16-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US21-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US21-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US17-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| TC-US17-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
 
-**Criterio de cierre:** un caso solo se marca como aprobado cuando se automatiza o ejecuta según la estrategia acordada, pasa en el entorno definido y cuenta con evidencia. No se deben registrar pruebas como aprobadas solo por haberlas documentado.
-
----
+**Criterio de cierre:** un caso solo se marca como aprobado cuando se ejecuta en el entorno definido, pasa y cuenta con evidencia. No registrar pruebas como aprobadas solo por haberlas documentado.
 
 ## 3. Protocolo de pruebas de usabilidad
 
@@ -311,7 +335,7 @@ No se deben dejar enlaces de evidencia inventados. Si no existe una evidencia, i
 
 ### 4.3 Estado de pruebas
 
-La estrategia documenta seis casos asociados a US15, US16 y US21. En esta versión se encuentran **pendientes de ejecución**. Cuando se ejecuten, registrar para cada caso el resultado real, fecha, entorno, responsable y enlace a la evidencia.
+La estrategia de pruebas de este documento se centra en las historias mostradas en las capturas: US12, US13, US14, US15 y US17. Se documentan diez casos, dos por historia, todos **pendientes de ejecución**. Esto no cambia por sí solo el reporte de qué historias fueron completadas en el Sprint 2. Al ejecutarlos, registrar el resultado real, fecha, entorno, responsable y enlace a la evidencia.
 
 ### 4.4 Deuda técnica y pendientes
 
@@ -331,9 +355,8 @@ La estrategia documenta seis casos asociados a US15, US16 y US21. En esta versi�
 - [ ] Presupuesto de preoperación identificado como estimación del esfuerzo de integración.
 - [ ] Costos operativos descritos como escenario sujeto a supuestos, no como gasto real confirmado.
 - [ ] Matriz de probabilidad e impacto y matriz RACI revisadas por el equipo.
-- [ ] Estrategia de pruebas y dos escenarios por cada historia completada documentados.
+- [ ] Estrategia de pruebas y dos escenarios para cada historia mostrada en el tablero (US12, US13, US14, US15 y US17) documentados.
 - [ ] Estado de ejecución de pruebas actualizado con resultados reales cuando estén disponibles.
 - [ ] Protocolo de usabilidad preparado para ejecución en Sprint 3.
 - [ ] Evidencias reales de desarrollo y ceremonias agregadas.
 - [ ] Historias completadas y pendientes alineadas con el backlog del sprint.
----
