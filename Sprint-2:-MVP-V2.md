@@ -77,23 +77,32 @@ Este escenario no representa consumo real ni una proyección financiera validada
 
 #### 5.2 Matriz de probabilidad e impacto
 
-La clasificación debe realizarla el equipo con la matriz institucional. No se asignan niveles definitivos sin evaluación conjunta.
+La siguiente clasificación es una propuesta preliminar para el proyecto Paralelo. La probabilidad y el impacto deben validarse con el equipo. Los niveles resultantes se asignan usando la matriz de probabilidad e impacto de la guía institucional del Sprint 2.
 
-**Probabilidad:** Seguro, Muy probable, Posible, Poco probable, Raro.  
-**Impacto:** Despreciable, Marginal, Moderado, Crítico, Catastrófico.
+| Código | Riesgo | Probabilidad propuesta | Impacto propuesto | Nivel resultante |
+|---|---|---|---|---|
+| R1 | Interpretación incorrecta del esquemático | Posible | Crítico | Moderado |
+| R2 | Plan de montaje inválido | Posible | Crítico | Moderado |
+| R3 | Indisponibilidad de servicios de IA | Poco probable | Moderado | Bajo |
+| R4 | Consumo excesivo de recursos | Posible | Moderado | Moderado |
+| R5 | Pérdida o exposición de información | Poco probable | Catastrófico | Alto |
+| R6 | Fallos de autenticación o autorización | Poco probable | Crítico | Moderado |
+| R7 | Modificaciones incorrectas mediante IA | Posible | Moderado | Moderado |
+| R8 | Dificultades de usabilidad | Muy probable | Moderado | Moderado |
+| R9 | Cobertura insuficiente de pruebas | Muy probable | Crítico | Moderado |
+| R10 | Dependencia de servicios externos | Posible | Moderado | Moderado |
 
-| Código | Probabilidad | Impacto | Nivel resultante |
-|---|---|---|---|
-| R1 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R2 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R3 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R4 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R5 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R6 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R7 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R8 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R9 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
-| R10 | Pendiente de evaluar | Pendiente de evaluar | Pendiente |
+##### Matriz institucional
+
+| Probabilidad ↓ / Impacto → | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
+|---|---|---|---|---|---|
+| **Seguro** | Bajo | Moderado | Alto | Extremo | Extremo |
+| **Muy probable** | Mínimo | Bajo | **R8 — Moderado** | **R9 — Moderado** | Extremo |
+| **Posible** | Mínimo | Bajo | **R4, R7, R10 — Moderado** | **R1, R2 — Moderado** | Alto |
+| **Poco probable** | Mínimo | Bajo | **R3 — Bajo** | **R6 — Moderado** | **R5 — Alto** |
+| **Raro** | Mínimo | Mínimo | Bajo | Moderado | Alto |
+
+La ubicación de los riesgos en la matriz es una propuesta para la entrega académica y debe revisarse en equipo. Los niveles se obtienen de la matriz institucional; no son resultados de mediciones históricas del proyecto.
 
 #### 5.3 Matriz RACI
 
