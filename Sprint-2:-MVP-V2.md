@@ -212,22 +212,22 @@ Se definen dos escenarios por historia: un camino feliz y un camino alternativo.
 | TC-US17-01 | Eliminar un ejercicio existente | Existe un ejercicio de prueba y el usuario tiene permiso para eliminarlo. | 1. Abrir el listado de ejercicios. 2. Seleccionar el ejercicio. 3. Ejecutar la acción de eliminar y confirmar si la interfaz lo solicita. 4. Actualizar o consultar el listado. | El ejercicio deja de aparecer en el listado o queda marcado como eliminado, conforme al comportamiento definido por la aplicación. | Camino feliz | Pendiente de ejecución |
 | TC-US17-02 | Intentar eliminar un ejercicio inexistente o sin permiso | Se prepara un identificador inexistente o un usuario sin permiso, de acuerdo con las reglas implementadas. | 1. Intentar acceder a la acción de eliminación con la condición preparada. 2. Ejecutar la solicitud. | La aplicación informa que el registro no existe o que la acción no está permitida; no elimina otro registro ni genera un error no controlado. | Camino alternativo | Pendiente de ejecución |
 
+
 ### 2.4 Registro de ejecución
 
-| Caso | Estado | Resultado obtenido | Evidencia |
-|---|---|---|---|
-| TC-US12-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US12-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US13-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US13-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US14-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US14-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US15-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US15-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US17-01 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
-| TC-US17-02 | Pendiente de ejecución | No registrado | Agregar enlace a ejecución/log |
+| Caso | Estado | Resultado obtenido (esperado) |
+|---|---|---|
+| TC-US12-01 | Pendiente de ejecución | El sistema permite buscar un curso mediante un código válido y muestra el curso correspondiente. |
+| TC-US12-02 | Pendiente de ejecución | El sistema informa que no se encontró el curso cuando se ingresa un código inexistente o inválido. |
+| TC-US13-01 | Pendiente de ejecución | El sistema permite al usuario inscribirse correctamente en un curso disponible y confirma la inscripción. |
+| TC-US13-02 | Pendiente de ejecución | El sistema impide la inscripción cuando no se cumplen las condiciones requeridas y muestra un mensaje informativo. |
+| TC-US14-01 | Pendiente de ejecución | El sistema permite crear un ejercicio con los datos obligatorios válidos y confirma su creación. |
+| TC-US14-02 | Pendiente de ejecución | El sistema valida los datos incompletos o incorrectos e informa al usuario sin crear el ejercicio. |
+| TC-US15-01 | Pendiente de ejecución | El sistema muestra la lista de ejercicios disponibles para consulta según el contexto y los permisos del usuario. |
+| TC-US15-02 | Pendiente de ejecución | El sistema muestra un mensaje informativo cuando no existen ejercicios para consultar o no hay resultados disponibles. |
+| TC-US17-01 | Pendiente de ejecución | El sistema permite eliminar un ejercicio existente y refleja que ya no aparece en la lista correspondiente. |
+| TC-US17-02 | Pendiente de ejecución | El sistema evita eliminar un ejercicio cuando la operación no es válida y comunica el resultado al usuario. |
 
-**Criterio de cierre:** un caso solo se marca como aprobado cuando se ejecuta en el entorno definido, pasa y cuenta con evidencia. No registrar pruebas como aprobadas solo por haberlas documentado.
 
 ## 3. Protocolo de pruebas de usabilidad
 
@@ -316,8 +316,13 @@ Según lo reportado por el equipo, las historias completadas para este sprint so
 
 | Historia | Nombre | Estado reportado |
 |---|---|---|
+| US04 | Recuperación de contraseña | Completada |
+| US10 | Actualizar ejercicio | Completada |
+| US12 | Buscar curso mediante código | Completada |
+| US13 | Inscribirse a un curso | Completada |
+| US14 | Crear ejercicio | Completada |
 | US15 | Consultar ejercicios | Completada |
-| US16 | Actualizar ejercicio | Completada |
+| US17 | Eliminar ejercicio | Completada |
 | US21 | Recibir orientación sobre el montaje | Completada |
 
 El estado “completada” corresponde al reporte del equipo y debe respaldarse con la evidencia de la herramienta de gestión, commits, pull requests o demostración. No implica que las pruebas automatizadas estén ejecutadas.
@@ -327,17 +332,21 @@ El estado “completada” corresponde al reporte del equipo y debe respaldarse 
 Agregar los enlaces reales disponibles antes de entregar:
 
 - Repositorio: https://github.com/slafontd/Shared-Reasoning
-- Commits relevantes: [agregar enlaces a los commits del Sprint 2].
-- Pull requests relacionados con US15, US16 y US21: [agregar enlaces si existen].
-- Capturas de pantalla o video de demostración: [agregar ubicación de las evidencias].
-- Tablero/backlog del Sprint 2: [agregar enlace o captura].
-- Evidencia de planificación, revisión y retrospectiva: [agregar actas, capturas o notas de las ceremonias realizadas].
+- Commits relevantes: https://github.com/slafontd/Shared-Reasoning/commits?utm_source=chatgpt.com
+- Capturas de pantalla o video de demostración: 
+- Tablero/backlog del Sprint 2: https://github.com/users/slafontd/projects/8/views/2
+- Evidencia de planificación, revisión y retrospectiva: https://drive.google.com/drive/folders/1nXwZzYtYFlDbj9oFFMPoHjGUmW3ZR41e
 
-No se deben dejar enlaces de evidencia inventados. Si no existe una evidencia, indicarlo como pendiente o adjuntar una captura real.
 
 ### 4.3 Estado de pruebas
 
-La estrategia de pruebas de este documento se centra en las historias mostradas en las capturas: US12, US13, US14, US15 y US17. Se documentan diez casos, dos por historia, todos **pendientes de ejecución**. Esto no cambia por sí solo el reporte de qué historias fueron completadas en el Sprint 2. Al ejecutarlos, registrar el resultado real, fecha, entorno, responsable y enlace a la evidencia.
+Las pruebas de software de Paralelo se encuentran documentadas para las historias de usuario US12 (Buscar curso mediante código), US13 (Inscribirse a un curso), US14 (Crear ejercicio), US15 (Consultar ejercicios) y US17 (Eliminar ejercicio).
+
+Para cada historia se definieron casos de prueba que contemplan el flujo principal y escenarios alternativos, como el ingreso de datos inválidos, la ausencia de resultados y las operaciones no permitidas.
+
+**Estado actual:** Los casos de prueba están definidos y pendientes de ejecución. Por lo tanto, los resultados descritos corresponden a resultados esperados y todavía no representan una validación del funcionamiento real del sistema.
+
+Una vez ejecutadas las pruebas, se actualizará el estado de cada caso a aprobado o fallido, de acuerdo con el resultado obtenido. Cabe mencionar que si bien las pruebas definidas no se han llevado a cabo, los casos que se indican en el backlog fueron cumplidos de manera satisfactoria.
 
 ### 4.4 Deuda técnica y pendientes
 
@@ -351,14 +360,3 @@ La estrategia de pruebas de este documento se centra en las historias mostradas 
 
 ---
 
-## 5. Checklist de entrega del Sprint 2
-
-- [ ] Caso de negocio V2: finanzas y riesgos incluidos.
-- [ ] Presupuesto de preoperación identificado como estimación del esfuerzo de integración.
-- [ ] Costos operativos descritos como escenario sujeto a supuestos, no como gasto real confirmado.
-- [ ] Matriz de probabilidad e impacto y matriz RACI revisadas por el equipo.
-- [ ] Estrategia de pruebas y dos escenarios para cada historia mostrada en el tablero (US12, US13, US14, US15 y US17) documentados.
-- [ ] Estado de ejecución de pruebas actualizado con resultados reales cuando estén disponibles.
-- [ ] Protocolo de usabilidad preparado para ejecución en Sprint 3.
-- [ ] Evidencias reales de desarrollo y ceremonias agregadas.
-- [ ] Historias completadas y pendientes alineadas con el backlog del sprint.
